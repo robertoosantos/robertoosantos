@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="res/profile.png" alt="Professional Headshot" style="border-radius: 50%;">
+  <img src="res/profile.jpg" height="150" alt="Professional Headshot" style="border-radius: 50%;">
   <h1>👋 Hello, I'm Roberto S.</h1>
   <h3>People | Product | Software | Data | AI | Agile </h3>
 </div>
